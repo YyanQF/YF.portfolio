@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/YF.portfolio/static/css/main.ca49e027.css",
+    "main.js": "/YF.portfolio/static/js/main.25b471ee.js",
+    "static/js/453.629e7439.chunk.js": "/YF.portfolio/static/js/453.629e7439.chunk.js",
+    "static/media/project-dashboard.png": "/YF.portfolio/static/media/project-dashboard.7d378577b5c2e361b3fc.png",
+    "static/media/project-gallery.png": "/YF.portfolio/static/media/project-gallery.6210512f73249c9bf5d2.png",
+    "static/media/profile.jpeg": "/YF.portfolio/static/media/profile.f5018e1d9a3cbcd1a2f7.jpeg",
+    "static/media/project-generative.jpeg": "/YF.portfolio/static/media/project-generative.128110e11857a6b6f6b2.jpeg",
+    "static/media/project-game.jpeg": "/YF.portfolio/static/media/project-game.92a28e535a3c5487b8c6.jpeg",
+    "index.html": "/YF.portfolio/index.html",
+    "main.ca49e027.css.map": "/YF.portfolio/static/css/main.ca49e027.css.map",
+    "main.25b471ee.js.map": "/YF.portfolio/static/js/main.25b471ee.js.map",
+    "453.629e7439.chunk.js.map": "/YF.portfolio/static/js/453.629e7439.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ca49e027.css",
+    "static/js/main.25b471ee.js"
+  ]
+}
