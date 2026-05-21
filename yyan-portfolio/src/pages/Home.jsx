@@ -5,6 +5,7 @@ import HeroSection from "../components/HeroSection";
 import AboutSection from "../components/AboutSection";
 import TechStackSection from "../components/TechStackSection";
 import ProjectsSection from "../components/ProjectsSection";
+import ContactSection from "../components/ContactSection";
 
 
 function Home() {
@@ -16,6 +17,7 @@ function Home() {
         <AboutSection />
         <TechStackSection />
         <ProjectsSection />
+        <ContactSection />
     </div>
     );
 }
