@@ -1,20 +1,22 @@
 {
   "files": {
-    "main.css": "/YF.portfolio/static/css/main.ca49e027.css",
-    "main.js": "/YF.portfolio/static/js/main.2e12a7ef.js",
+    "main.css": "/YF.portfolio/static/css/main.06002279.css",
+    "main.js": "/YF.portfolio/static/js/main.1f82870d.js",
     "static/js/453.629e7439.chunk.js": "/YF.portfolio/static/js/453.629e7439.chunk.js",
-    "static/media/project-dashboard.png": "/YF.portfolio/static/media/project-dashboard.7d378577b5c2e361b3fc.png",
-    "static/media/project-gallery.png": "/YF.portfolio/static/media/project-gallery.6210512f73249c9bf5d2.png",
+    "static/media/study.png": "/YF.portfolio/static/media/study.b82d5a77bd0631756333.png",
+    "static/media/cure.png": "/YF.portfolio/static/media/cure.b356457a0d40d678e9c6.png",
+    "static/media/meowornever.png": "/YF.portfolio/static/media/meowornever.6ec95cf9e66d52638860.png",
     "static/media/profile.jpeg": "/YF.portfolio/static/media/profile.f5018e1d9a3cbcd1a2f7.jpeg",
-    "static/media/project-generative.jpeg": "/YF.portfolio/static/media/project-generative.128110e11857a6b6f6b2.jpeg",
-    "static/media/project-game.jpeg": "/YF.portfolio/static/media/project-game.92a28e535a3c5487b8c6.jpeg",
+    "static/media/p5.js.png": "/YF.portfolio/static/media/p5.js.803abdb8a7f1b2da5a8e.png",
+    "static/media/python.png": "/YF.portfolio/static/media/python.e5ebb34852e208d4e672.png",
+    "static/media/imageclass.jpg": "/YF.portfolio/static/media/imageclass.79f99fda2e8784bc3ab7.jpg",
     "index.html": "/YF.portfolio/index.html",
-    "main.ca49e027.css.map": "/YF.portfolio/static/css/main.ca49e027.css.map",
-    "main.2e12a7ef.js.map": "/YF.portfolio/static/js/main.2e12a7ef.js.map",
+    "main.06002279.css.map": "/YF.portfolio/static/css/main.06002279.css.map",
+    "main.1f82870d.js.map": "/YF.portfolio/static/js/main.1f82870d.js.map",
     "453.629e7439.chunk.js.map": "/YF.portfolio/static/js/453.629e7439.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.ca49e027.css",
-    "static/js/main.2e12a7ef.js"
+    "static/css/main.06002279.css",
+    "static/js/main.1f82870d.js"
   ]
 }
